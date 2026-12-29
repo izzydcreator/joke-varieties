@@ -19,7 +19,7 @@ export const brandConfig = {
   contact: {
     whatsappNumber: '2349020387508',
     whatsappMessage: "Hello Joke Varieties, I'd like to make an enquiry about your collection.",
-    email: 'hello@jokevarities.com',
+    email: 'hello@jokevarieties.com',
     instagramUrl: null as string | null,
   },
   copy: {
@@ -33,7 +33,7 @@ export const brandConfig = {
     lookbookEyebrow: 'FOUND YOUR FIT.',
     lookbookFirstLine: 'Style that',
     lookbookEmphasis: 'stands out.',
-    lookbookDescription: 'Explore outfit and discover fresh ways to wear your next favourite find.',
+    lookbookDescription: 'Explore outfit ideas and discover fresh ways to wear your next favourite find.',
     lookbookSectionLabel: 'STYLE INSPIRATION',
     buildFitSectionLabel: 'BUILD YOUR LOOK',
     navigationWordmarkHint: 'Joke Varieties',
