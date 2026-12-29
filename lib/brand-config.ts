@@ -8,7 +8,7 @@ export const brandConfig = {
   seoTitle: 'Joke Varieties — Thrift Wear, Denim & Everyday Style',
   seoDescription: 'Shop thrift fashion from Joke Varieties. Discover baggy jeans, denim gowns, denim skirts and more. Nationwide delivery from Surulere, Lagos.',
   googleFontsUrl: 'https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap',
-  fonts: { display: "'Playfair Display', Georgia, serif", sans: "'DM Sans', Arial, sans-serif" },
+  fonts: { display: '"Playfair Display", Georgia, serif', sans: '"DM Sans", Arial, sans-serif' },
   colors: {
     primary: '#263C49',
     background: '#080B0D',
@@ -17,9 +17,9 @@ export const brandConfig = {
     muted: '#A6B2B7'
   },
   contact: {
-    whatsappNumber: '2347026125855',
+    whatsappNumber: '2349020387508',
     whatsappMessage: "Hello Joke Varieties, I'd like to make an enquiry about your collection.",
-    email: 'hello@jokevarities.com',
+    email: 'hello@jokevarieties.com',
     instagramUrl: null as string | null,
   },
   copy: {
