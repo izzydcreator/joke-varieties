@@ -17,9 +17,9 @@ export const brandConfig = {
     muted: '#A6B2B7'
   },
   contact: {
-    whatsappNumber: '2349018324226',
+    whatsappNumber: '2347026125855',
     whatsappMessage: "Hello Joke Varieties, I'd like to make an enquiry about your collection.",
-    email: '',
+    email: 'hello@jokevarities.com',
     instagramUrl: null as string | null,
   },
   copy: {
